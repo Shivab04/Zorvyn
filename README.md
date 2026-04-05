@@ -44,8 +44,4 @@ Preview production build:
 npm run preview
 ```
 
-## Notes
 
-- Initial data is mock data in `src/App.tsx`, then persisted in `localStorage`.
-- Role behavior is intentionally frontend-only to demonstrate UI-level RBAC behavior.
-- If Node warns about version compatibility, upgrade Node to `22.12+` (or `20.19+`) for the cleanest Vite experience.
